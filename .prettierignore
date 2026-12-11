@@ -1,0 +1,9 @@
+.expo/
+.husky/_/
+assets/
+dist/
+expo-env.d.ts
+node_modules/
+package-lock.json
+src/uniwind-types.d.ts
+web-build/
